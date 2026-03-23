@@ -4,7 +4,7 @@ const cors = require('cors');
 const livroControllers = require('./controllers/LivroControllers.js');
 
 const app = express();
-const PORT = 3000;
+const PORT = 3303;
 
 app.use(express.json());
 app.use(cors());
